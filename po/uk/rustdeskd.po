@@ -2,748 +2,807 @@ msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-05-21 05:04+0000\n"
 "Last-Translator: Dan <jonweblin2205@protonmail.com>\n"
-"Language-Team: Ukrainian <https://hosted.weblate.org/projects/openwrt/luciapplicationsrustdeskd/uk/>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/openwrt/"
+"luciapplicationsrustdeskd/uk/>\n"
 "Language: uk\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Weblate 2026.6.dev0\n"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2187
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2361
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2392
 msgid "%d Devices"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2314
-msgid "ALWAYS_USE_RELAY"
-msgstr "ALWAYS_USE_RELAY"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2462
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2519
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2698
+msgid "Access Key"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1767
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1775
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1791
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1949
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1957
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1973
 msgid "Action"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2292
-msgid "Additional rendezvous servers. Add one server per entry (hostname or hostname:port)"
-msgstr "Додаткові Rendezvous-сервери. Додавайте по одному серверу на запис (hostname або hostname:port)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2476
+msgid "Additional ID Servers"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1845
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2034
 msgid "All existing clients will need to be reconfigured."
 msgstr "Усі наявні клієнти доведеться переналаштувати."
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1766
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1774
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1790
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1922
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2383
+msgid "Allow WAN"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1948
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1956
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1972
 msgid "Architecture"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1570
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2380
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2570
+msgid "Archive"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1836
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2563
 msgid "Backup & Restore"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1533
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2687
+msgid "Backup Contents"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1784
 msgid "Backup downloaded successfully"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2358
-msgid "Bandwidth limit per single connection in MB/s (0 = default)"
-msgstr "Обмеження пропускної здатності на одне підключення в МБ/с (0 = типово)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2613
+msgid "Backup file is too large (max 12 MB)."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1842
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2902
+msgid "Bandwidth & Logging"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2550
+msgid "Bandwidth threshold before reducing stream quality"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2880
+msgid "Basic & Network"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2897
+msgid "Basic Settings"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2493
+msgid "Bytes (0 = system default)"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2031
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2345
 msgid "Cannot regenerate: No public key exists yet."
 msgstr "Неможливо перегенерувати: відкритого ключа ще не існує."
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1632
-msgid "Cannot start service: Enable the ID Server or Relay Server in the configuration first."
-msgstr "Неможливо запустити службу: спочатку увімкніть ID-сервер або Реле-сервер у конфігурації."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2027
+msgid "Cannot regenerate: Start the ID Server first."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1561
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2467
+msgid "CIDR format, used to detect LAN connections"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1827
 msgid "Client"
 msgstr "Клієнт"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1748
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2497
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2890
+msgid "Client & Runtime"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2485
+msgid "Client Download URL"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2383
+msgid "Close WAN"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1930
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2743
 msgid "Collecting data..."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1762
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1770
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1786
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1944
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1952
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1968
 msgid "Component"
 msgstr "Компонент"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1756
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1938
 #, fuzzy
 msgid "Component Update"
 msgstr "Компонент"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1845
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2495
+msgid "Config Serial"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2891
+msgid ""
+"Configure client download URL, UDP buffer, config serial, and log level."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2881
+msgid "Configure listening port, access key, and LAN subnet matching."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2898
+msgid "Configure relay listening port and access key."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2907
+msgid "Connection Downgrade"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2034
 msgid "Continue?"
 msgstr "Продовжити?"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1830
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2903
+msgid "Control per-connection speed, bandwidth caps, and log verbosity."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2012
 msgid "Copied to clipboard"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1834
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2016
 msgid "Copy"
 msgstr "Копіювати"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1411
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1694
 msgid "Core downloaded and installed successfully!"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2022
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2199
 msgid "Core update available (%s)"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1522
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1773
 msgid "Creating Backup..."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1991
-msgid "Critical: Core binaries (hbbs/hbbr) are not installed. Download them in Component Update below."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2168
+msgid ""
+"Critical: Core binaries are not installed. Download them in Component Update "
+"below."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1764
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1772
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1788
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1946
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1954
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1970
 msgid "Current Version"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2370
-msgid "DOWNGRADE_START_CHECK"
-msgstr "DOWNGRADE_START_CHECK"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2487
+msgid "Custom download link shown in clients"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2366
-msgid "DOWNGRADE_THRESHOLD"
-msgstr "DOWNGRADE_THRESHOLD"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2324
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2347
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2484
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2505
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2543
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2730
 msgid "Debug"
 msgstr "Налагодження"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2320
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2343
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2480
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2501
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2539
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2726
 msgid "Default"
 msgstr "Типово"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2288
-msgid "Default relay servers. Add one server per entry (hostname or hostname:port)"
-msgstr "Типові реле-сервери. Додавайте по одному серверу на запис (hostname або hostname:port)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2027
-msgid "Degraded: Running (%s, %d devices) — %s."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2460
+msgid "Default: 21116"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2296
-msgid "Determine if the connection comes from LAN. Use CIDR notation."
-msgstr "Визначає, чи підключення надходить із LAN. Використовуйте нотацію CIDR."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2517
+msgid "Default: 21117"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1719
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2204
+msgid "Degraded: Running (%s, %d devices): %s."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2695
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2700
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2705
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2710
+msgid "Description"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1901
 #, fuzzy
 msgid "Device Database"
 msgstr "Стан служби"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1618
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2224
-#, fuzzy
-msgid "Disable Boot"
-msgstr "Вимкнути"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2703
+msgid "Device Records"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1606
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2122
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2140
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2218
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2304
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2316
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2396
 msgid "Disabled"
 msgstr "Вимкнено"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2388
-msgid "Download an archive containing your RustDesk public/private keys, device lists, address books, and configurations."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2552
+msgid "Downgrade Check Delay"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1804
-msgid "Download and install the official RustDesk server core binaries for your OpenWrt architecture."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2547
+msgid "Downgrade Threshold"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2386
-msgid "Download backup"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1986
+msgid ""
+"Download and install the official server core binaries for your router "
+"architecture."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1348
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1394
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1436
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2582
+msgid "Download Backup"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1631
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1677
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1719
 #, fuzzy
 msgid "Downloading..."
 msgstr "Завантаження…"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2275
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2329
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2453
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2510
 msgid "Enable"
 msgstr "Увімкнути"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1618
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1624
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2224
-#, fuzzy
-msgid "Enable Boot"
-msgstr "Увімкнути"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1629
-msgid "Enable ID Server or Relay Server first"
-msgstr "Спочатку увімкніть ID-сервер або Реле-сервер"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2239
-msgid "Enable ID Server or Relay Server in Configuration first"
-msgstr "Спочатку увімкніть ID-сервер або Реле-сервер у Конфігурації"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1606
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2122
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2140
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2218
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2304
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2316
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2395
 msgid "Enabled"
 msgstr "Увімкнено"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2321
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2344
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2481
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2700
+msgid "Encryption key pair for client authentication"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2502
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2540
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2727
 msgid "Error"
 msgstr "Помилка"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1479
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1507
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1538
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1614
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1872
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1602
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1758
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1789
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2050
 #, fuzzy
 msgid "Error: "
 msgstr "Помилка:"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1535
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2569
+msgid "Export Backup"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2573
+msgid ""
+"Export server keys, registered devices, and configuration into a backup "
+"archive."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1786
 #, fuzzy
 msgid "Failed to create backup"
 msgstr "Не вдалося перезапустити службу:"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1451
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1452
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1734
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1735
 #, fuzzy
 msgid "Failed to execute update: "
 msgstr "Не вдалося перезапустити службу:"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2553
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2799
 msgid "Failed to load log data: "
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1672
-#, fuzzy
-msgid "Failed to restart service: "
-msgstr "Не вдалося перезапустити службу:"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2623
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2644
+msgid "Failed to read selected file."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1640
-#, fuzzy
-msgid "Failed to start service: "
-msgstr "Не вдалося запустити службу:"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1656
-#, fuzzy
-msgid "Failed to stop service: "
-msgstr "Не вдалося зупинити службу:"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1419
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1420
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1445
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1446
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1702
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1703
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1728
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1729
 #, fuzzy
 msgid "Failed to update core: "
 msgstr "Не вдалося запустити службу:"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1476
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1504
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1611
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1599
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1755
 #, fuzzy
 msgid "Failed: "
 msgstr "Не вдалося:"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2315
-msgid "Force all connections to use relay servers"
-msgstr "Примушувати всі підключення використовувати реле-сервери"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2481
+msgid "Force Relay"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2398
-#, fuzzy
-msgid "Generate archive"
-msgstr "Перегенерувати ключ"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2389
+msgid "Generated"
+msgstr ""
 
 #: applications/luci-app-rustdeskd/root/usr/share/rpcd/acl.d/luci-app-rustdeskd.json:3
 msgid "Grant access to RustDesk Server configuration"
 msgstr "Надати доступ до конфігурації RustDesk Server"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1706
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1786
-msgid "HBBR (Relay Server)"
-msgstr "HBBR (Реле-сервер)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2011
-msgid "HBBR relay is not running"
-msgstr ""
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1689
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1770
-msgid "HBBS (ID Server)"
-msgstr "HBBS (ID-сервер)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2013
-msgid "HBBS ID server is not running"
-msgstr ""
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2037
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2214
 msgid "Healthy: Running normally (core %s, %d registered terminals)."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1568
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2624
-msgid "ID Server (hbbs)"
-msgstr "ID-сервер (hbbs)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2473
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2478
+msgid "Hostname or host:port, one per entry"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2323
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2346
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2483
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1834
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1885
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1952
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2173
+msgid "ID Server"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2710
+msgid "ID server and relay server parameters"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2190
+msgid "ID server is not running"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2498
+msgid "Increment to push updated settings to clients"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2504
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2542
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2729
 msgid "Info"
 msgstr "Інформація"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1921
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1928
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1935
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1939
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2028
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2038
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2365
+msgid "Initialized"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2410
+msgid "Install ID Server or Relay Server binary first"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2098
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2105
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2112
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2116
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2205
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2215
 msgid "Installed"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2203
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2377
 msgid "Internal"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1206
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2628
+msgid "Invalid backup archive: file is not a valid gzip archive."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2609
+msgid "Invalid backup file: file is empty."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1428
 msgid "Invalid characters detected"
 msgstr "Виявлено недійсні символи"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1214
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1436
 msgid "Invalid characters."
 msgstr "Недійсні символи."
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2283
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2337
-msgid "Key (-k, --key)"
-msgstr "Ключ (-k, --key)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2617
+msgid "Invalid file format. Please select a .tar.gz or .tgz backup archive."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1858
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2693
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2698
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2703
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2708
+msgid "Item"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2047
 #, fuzzy
 msgid "Key regeneration failed: "
 msgstr "Не вдалося перегенерувати ключ:"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1854
-msgid "Keys deleted. Starting service to generate new keys..."
-msgstr "Ключі видалено. Запуск служби для генерації нових ключів…"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2295
-msgid "LAN Mask (--mask)"
-msgstr "Маска LAN (--mask)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1501
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2199
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1752
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2373
 msgid "LAN Only"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1740
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2209
-msgid "LAN Service"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2466
+msgid "LAN Subnet Mask"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2351
-msgid "LIMIT_SPEED"
-msgstr "LIMIT_SPEED"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1765
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1773
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1789
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1947
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1955
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1971
 msgid "Latest Version"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1571
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2463
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2520
+msgid "Leave blank to use the auto-generated key"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2457
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2514
+msgid "Listening Port"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1837
 msgid "Log"
 msgstr "Журнал"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2319
-msgid "Logging level for the ID server"
-msgstr "Рівень журналу для ID-сервера"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2500
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2538
+msgid "Log Level"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2342
-msgid "Logging level for the relay server"
-msgstr "Рівень журналу для реле-сервера"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2535
+msgid "MB/s across all connections (0 = unlimited)"
+msgstr ""
 
 #: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2525
+msgid "Mb/s per connection (0 = unlimited)"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2530
+msgid "MB/s per connection (0 = unlimited)"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2771
 msgid "No log entries found."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2182
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2356
 msgid "Normal"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1922
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1929
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1935
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1939
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2122
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2140
-msgid "Not Installed"
-msgstr ""
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2166
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2191
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2336
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2365
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2390
 #, fuzzy
 msgid "Not generated yet"
 msgstr "Перегенерувати ключ"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2284
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2338
-msgid "Only allow clients with the same key. If empty, uses auto-generated key"
-msgstr "Дозволяти лише клієнтів з тим самим ключем. Якщо порожнє, використовується автоматично згенерований ключ"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2099
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2106
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2112
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2116
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2304
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2316
+msgid "Not Installed"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1214
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1436
 msgid "Only alphanumeric and base64 characters (+/=) allowed."
 msgstr "Дозволено лише алфавітно-цифрові та base64-символи (+/=)."
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1567
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1833
 msgid "Overview"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2278
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2332
-msgid "Port (-p, --port)"
-msgstr "Порт (-p, --port)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2588
+msgid "Overwrite"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1464
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1496
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1599
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1588
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1747
 msgid "Processing..."
 msgstr "Обробка…"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1817
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1999
 msgid "Public Key"
 msgstr "Відкритий ключ"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2209
-#, fuzzy
-msgid "Public Service"
-msgstr "Відкритий ключ"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2019
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2196
 #, fuzzy
 msgid "Public key not generated yet"
 msgstr "Перегенерувати ключ"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2318
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2341
-msgid "RUST_LOG"
-msgstr "RUST_LOG"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2580
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2826
 msgid "Refresh"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1878
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1882
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2053
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2059
 msgid "Regenerate Key"
 msgstr "Перегенерувати ключ"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1839
-msgid "Regenerate the key pair (requires existing key)"
-msgstr "Перегенерувати пару ключів (потрібен наявний ключ)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2172
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2347
 msgid "Regenerate the key pair (will restart service)"
 msgstr "Перегенерувати пару ключів (службу буде перезапущено)"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1850
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2040
 msgid "Regenerating..."
 msgstr "Перегенерація…"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1569
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2625
-msgid "Relay Server (hbbr)"
-msgstr "Реле-сервер (hbbr)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2705
+msgid "Registered remote terminals and peer list"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2287
-msgid "Relay Servers (-r, --relay-servers)"
-msgstr "Реле-сервери (-r, --relay-servers)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2885
+msgid "Relay & Cluster"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1560
-msgid "Remote Desktop Software Server configuration."
-msgstr "Конфігурація сервера програми віддаленого керування робочим столом."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1835
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1895
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1968
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2174
+msgid "Relay Server"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2291
-msgid "Rendezvous Servers (-R, --rendezvous-servers)"
-msgstr "Rendezvous-сервери (-R, --rendezvous-servers)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2188
+msgid "Relay server is not running"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1677
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2471
+msgid "Relay Servers"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1825
+msgid "Remote Desktop Server"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1873
 msgid "Restart"
 msgstr "Перезапустити"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2403
-msgid "Restore backup"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2587
+msgid "Restore Backup"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2448
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2663
 msgid "Restore failed: "
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2451
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2666
 msgid "Restore request failed: "
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2440
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2654
 msgid "Restore successful. Service restarted."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2405
-msgid "Restore your RustDesk data from a previously downloaded .tar.gz backup archive."
-msgstr ""
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2429
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2638
 #, fuzzy
 msgid "Restoring..."
 msgstr "Перегенерація…"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2074
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2116
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2134
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2151
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2155
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2482
+msgid "Route all remote sessions through relay servers"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2251
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2298
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2310
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2321
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2325
 msgid "Running"
 msgstr "Запущено"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2568
-msgid "RustDesk Server Log"
-msgstr "Журнал RustDesk Server"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1559
 #: applications/luci-app-rustdeskd/root/usr/share/luci/menu.d/luci-app-rustdeskd.json:3
 #, fuzzy
 msgid "RustDeskd"
 msgstr "RustDesk Server"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2356
-msgid "SINGLE_BANDWIDTH"
-msgstr "SINGLE_BANDWIDTH"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2594
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2840
 msgid "Scroll to bottom"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2587
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2833
 msgid "Scroll to top"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2491
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2737
 msgid "Search logs..."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2305
-msgid "Serial Number (-s, --serial)"
-msgstr "Серійний номер (-s, --serial)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1999
-msgid "Service Error: %s enabled in config but not running. Check configuration or logs."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2555
+msgid "Seconds before starting downgrade evaluation"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1586
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1763
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1771
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1787
-msgid "Service Status"
-msgstr "Стан служби"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2004
-msgid "Service Stopped: Both HBBS and HBBR are stopped. Start them from the cards above."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2680
+msgid "Select Archive..."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1608
-msgid "Service disabled at boot"
-msgstr "Службу вимкнено при завантаженні"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1826
+msgid "Self-hosted remote desktop server configuration."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1608
-msgid "Service enabled at boot"
-msgstr "Службу увімкнено при завантаженні"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2814
+msgid "Server Log"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1865
-msgid "Service start may have failed. Check status above."
-msgstr "Запуск служби міг не вдатися. Перевірте стан вище."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2708
+msgid "Service Config"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1863
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2176
+msgid ""
+"Service Error: %s enabled in config but not running. Check configuration or "
+"logs."
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2044
 msgid "Service started with new key"
 msgstr "Службу запущено з новим ключем"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2303
-msgid "Sets UDP receive buffer size (0 = system default)"
-msgstr "Встановлює розмір буфера прийому UDP (0 = системне типове значення)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1852
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1945
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1953
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1969
+msgid "Service Status"
+msgstr "Стан служби"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2308
-msgid "Sets configure update serial number"
-msgstr "Встановлює серійний номер оновлення конфігурації"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2181
+msgid ""
+"Service Stopped: Both ID and Relay servers are stopped. Click \"Start "
+"Service\" above to start."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2311
-msgid "Sets the download URL of RustDesk software for clients"
-msgstr "Встановлює URL для завантаження ПЗ RustDesk для клієнтів"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2908
+msgid "Set thresholds for automatic bitrate downgrade on congested links."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2281
-msgid "Sets the listening port for the ID/Rendezvous server"
-msgstr "Встановлює порт прослуховування для ID/Rendezvous-сервера"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2528
+msgid "Single Connection Bandwidth"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2335
-msgid "Sets the listening port for the relay server"
-msgstr "Встановлює порт прослуховування для реле-сервера"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2886
+msgid "Specify relay servers, fallback ID servers, and relay routing policy."
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2310
-msgid "Software Download URL (-u, --software-url)"
-msgstr "URL для завантаження ПЗ (-u, --software-url)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2523
+msgid "Speed Limit"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2353
-msgid "Speed limit per connection in Mb/s (0 = default)"
-msgstr "Обмеження швидкості на одне підключення в Мбіт/с (0 = типово)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1861
+msgid "Start Service"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1696
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1713
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2127
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2145
-msgid "Start"
-msgstr "Почати"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1645
-#, fuzzy
-msgid "Start All"
-msgstr "Почати"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1606
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2218
-msgid "Start at Boot"
-msgstr "Запускати при завантаженні"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2372
-msgid "Start check time for connection downgrade"
-msgstr "Час початку перевірки для зниження якості підключення"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2238
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1859
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2409
 msgid "Start the service"
 msgstr "Запустити службу"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2173
-msgid "Start the service first to generate the initial key"
-msgstr "Спочатку запустіть службу, щоб згенерувати початковий ключ"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2021
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2343
+msgid "Start the service first to regenerate keys"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2127
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2145
-msgid "Stop"
-msgstr "Зупинити"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2694
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2699
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2704
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2709
+msgid "Status"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1661
-#, fuzzy
-msgid "Stop All"
-msgstr "Зупинити"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1867
+msgid "Stop Service"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2075
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2117
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2135
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2152
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2156
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2252
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2299
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2311
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2322
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2326
 msgid "Stopped"
 msgstr "Зупинено"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2361
-msgid "TOTAL_BANDWIDTH"
-msgstr "TOTAL_BANDWIDTH"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1428
-msgid "This will download and install the official RustDesk server core. It may take a minute or two. Continue?"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1711
+msgid ""
+"This will download and install the official RustDesk server core. It may "
+"take a minute or two. Continue?"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2406
-#, fuzzy
-msgid "This will overwrite current data and restart the service."
-msgstr "Це перегенерує пару ключів та перезапустить службу."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2632
+msgid ""
+"This will overwrite your existing server data and restart the service. Are "
+"you sure?"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2422
-#, fuzzy
-msgid "This will overwrite your existing RustDesk data and restart the service. Are you sure?"
-msgstr "Це перегенерує пару ключів та перезапустить службу."
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1845
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2034
 msgid "This will regenerate the key pair and restart the service."
 msgstr "Це перегенерує пару ключів та перезапустить службу."
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2368
-msgid "Threshold for connection downgrade"
-msgstr "Поріг для зниження якості підключення"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2533
+msgid "Total Bandwidth Limit"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2363
-msgid "Total bandwidth limit in MB/s (0 = default)"
-msgstr "Загальне обмеження пропускної здатності в МБ/с (0 = типово)"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2325
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2348
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2485
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2506
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2544
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2731
 msgid "Trace"
 msgstr "Трасування"
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2300
-msgid "UDP Recv Buffer (-M, --rmem)"
-msgstr "Буфер прийому UDP (-M, --rmem)"
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2490
+msgid "UDP Receive Buffer"
+msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1225
-msgid "URL must start with http:// or https://"
-msgstr "URL має починатися з http:// або https://"
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2183
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2357
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2393
 msgid "Uninitialized"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1418
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1444
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1475
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1503
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2448
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1598
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1701
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1727
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1754
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2046
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2663
 msgid "Unknown error"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2464
-msgid "Upload archive..."
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2591
+msgid ""
+"Upload a backup archive to restore server data and automatically restart the "
+"service."
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1348
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1351
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1781
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1797
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1447
+msgid "URL must start with http:// or https://"
+msgstr "URL має починатися з http:// або https://"
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1631
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1634
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1963
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1979
 msgid "Version Update"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1729
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1911
 msgid "WAN Firewall"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1501
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2198
-msgid "WAN Open"
-msgstr ""
-
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2016
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2193
 msgid "WAN firewall is closed (LAN only, TCP 21115-21119 / UDP 21116)"
 msgstr ""
 
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2322
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2345
-#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2482
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:1752
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2372
+msgid "WAN Open"
+msgstr ""
+
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2503
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2541
+#: applications/luci-app-rustdeskd/htdocs/luci-static/resources/view/rustdeskd/general.js:2728
 msgid "Warning"
 msgstr "Попередження"
