@@ -1419,6 +1419,17 @@ function validateURL(section_id, value) {
 	return true;
 }
 
+function validateDowngradeThreshold(section_id, value) {
+	if (!value || value.length === 0)
+		return true;
+	if (!/^(?:0(?:\.\d+)?|1(?:\.0+)?)$/.test(value))
+		return _('Must be a decimal between 0 and 1 (e.g. 0.66)');
+	const num = parseFloat(value);
+	if (isNaN(num) || num <= 0 || num > 1)
+		return _('Must be greater than 0 and at most 1 (e.g. 0.66)');
+	return true;
+}
+
 function makeDot(variant, text) {
 	return E('span', { 'class': 'rustdeskd-dot rustdeskd-dot-' + variant }, text);
 }
@@ -2547,20 +2558,20 @@ return view.extend({
 		o.description = _('Leave blank to use the auto-generated key');
 		o.validate = validateKey;
 
-		o = s.taboption('hbbr', form.Value, 'relay_env_limit_speed', _('Speed Limit'));
-		o.datatype = 'uinteger';
-		o.description = _('Mb/s per connection (0 = unlimited)');
-		o.placeholder = '0';
-
 		o = s.taboption('hbbr', form.Value, 'relay_env_single_bandwidth', _('Single Connection Bandwidth'));
 		o.datatype = 'uinteger';
-		o.description = _('MB/s per connection (0 = unlimited)');
-		o.placeholder = '0';
+		o.description = _('Mb/s per connection (leave blank for server default)');
+		o.placeholder = '128';
 
 		o = s.taboption('hbbr', form.Value, 'relay_env_total_bandwidth', _('Total Bandwidth Limit'));
 		o.datatype = 'uinteger';
-		o.description = _('MB/s across all connections (0 = unlimited)');
-		o.placeholder = '0';
+		o.description = _('Mb/s across all connections (leave blank for server default)');
+		o.placeholder = '1024';
+
+		o = s.taboption('hbbr', form.Value, 'relay_env_limit_speed', _('Downgrade Speed Limit'));
+		o.datatype = 'uinteger';
+		o.description = _('Mb/s after connection downgrade (leave blank for server default)');
+		o.placeholder = '32';
 
 		o = s.taboption('hbbr', form.ListValue, 'relay_env_rust_log', _('Log Level'));
 		o.value('', _('Default'));
@@ -2572,14 +2583,14 @@ return view.extend({
 		o.default = '';
 
 		o = s.taboption('hbbr', form.Value, 'relay_env_downgrade_threshold', _('Downgrade Threshold'));
-		o.datatype = 'uinteger';
-		o.placeholder = '0';
-		o.description = _('Bandwidth threshold before reducing stream quality');
+		o.validate = validateDowngradeThreshold;
+		o.placeholder = '0.66';
+		o.description = _('Ratio of single-connection bandwidth (0 to 1, default 0.66)');
 
 		o = s.taboption('hbbr', form.Value, 'relay_env_downgrade_start_check', _('Downgrade Check Delay'));
 		o.datatype = 'uinteger';
-		o.placeholder = '0';
-		o.description = _('Seconds before starting downgrade evaluation');
+		o.placeholder = '1800';
+		o.description = _('Seconds before evaluating downgrade (default 1800)');
 
 		/* Backup & Restore Tab */
 		o = s.taboption('backup', form.DummyValue, '_backup_panel');
@@ -2928,7 +2939,7 @@ return view.extend({
 					{
 						title: _('Bandwidth & Logging'),
 						desc: _('Control per-connection speed, bandwidth caps, and log verbosity.'),
-						fields: ['relay_env_limit_speed', 'relay_env_single_bandwidth', 'relay_env_total_bandwidth', 'relay_env_rust_log']
+						fields: ['relay_env_single_bandwidth', 'relay_env_total_bandwidth', 'relay_env_limit_speed', 'relay_env_rust_log']
 					},
 					{
 						title: _('Connection Downgrade'),
